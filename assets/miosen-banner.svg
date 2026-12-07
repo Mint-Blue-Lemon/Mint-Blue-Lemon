@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mint-Blue-Lemon / Miosen</title>
+  <desc id="desc">Enterprise application foundations. A diagram connects the interface, access control and services.</desc>
+  <rect width="1200" height="300" fill="#f6f8fa"/>
+  <path d="M0 299H1200" stroke="#dce1e7"/>
+  <rect x="56" y="48" width="7" height="24" rx="2" fill="#168577"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="79" y="67" font-size="19" fill="#53616d">MINT-BLUE-LEMON / OPEN SOURCE</text>
+    <text x="56" y="151" font-size="64" font-weight="700" fill="#202a31">Miosen</text>
+    <text x="58" y="198" font-size="24" fill="#45545f">Build the foundation.</text>
+    <text x="58" y="234" font-size="24" fill="#45545f">Focus on your business.</text>
+    <g fill="none" stroke="#b9c6cb" stroke-width="2">
+      <path d="M785 150H841M939 150H988M890 124V83H988M890 176V217H988"/>
+    </g>
+    <rect x="681" y="123" width="104" height="54" rx="6" fill="#ffffff" stroke="#bdcbd1"/>
+    <rect x="841" y="123" width="98" height="54" rx="6" fill="#e3f0ed" stroke="#168577"/>
+    <rect x="988" y="57" width="152" height="52" rx="6" fill="#ffffff" stroke="#bdcbd1"/>
+    <rect x="988" y="124" width="152" height="52" rx="6" fill="#ffffff" stroke="#bdcbd1"/>
+    <rect x="988" y="191" width="152" height="52" rx="6" fill="#ffffff" stroke="#bdcbd1"/>
+    <g text-anchor="middle" font-size="17" fill="#35434c">
+      <text x="733" y="156">Interface</text>
+      <text x="890" y="156" fill="#126e63">Access</text>
+      <text x="1064" y="89">Organization</text>
+      <text x="1064" y="156">Files</text>
+      <text x="1064" y="223">Notifications</text>
+    </g>
+    <circle cx="890" cy="83" r="4" fill="#168577"/>
+    <circle cx="890" cy="217" r="4" fill="#bc722e"/>
+    <text x="681" y="273" font-size="14" fill="#667681">MODULAR FOUNDATIONS / ONE CONNECTED SYSTEM</text>
+  </g>
+</svg>
